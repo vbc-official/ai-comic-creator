@@ -11,7 +11,7 @@ metadata:
   version: "1.0.0"
 ---
 
-# AI Comic Creator — Chuyển ý tưởng thành truyện tranh
+# AI Comic Creator - Chuyển ý tưởng thành truyện tranh
 
 Skill hỗ trợ người viết truyện, tác giả nghiệp dư và nhà sáng tạo nội dung biến một ý tưởng sơ khai (1 câu hoặc 1 đoạn văn ngắn) thành **kịch bản phân khung (storyboard)** và **bộ prompt đồng nhất nhân vật** sẵn sàng dựng thành truyện tranh 4 khung (4-koma), truyện ngắn mạng xã hội hoặc Webtoon cuộn dọc.
 
@@ -29,10 +29,10 @@ Nếu người dùng chỉ đưa ra ý tưởng cốt truyện ngắn, áp dụn
 
 | Tham số | Mô tả | Smart Default |
 |---|---|---|
-| Định dạng truyện (Format) | 4-panel (Kishōtenketsu), Carousel Instagram (`4:5`), hay Webtoon cuộn dọc (`9:16`) | **4-Panel (4 khung vuông/dọc)** cho truyện ngắn, hoặc **Webtoon 6–8 khung** cho truyện có cốt truyện |
+| Định dạng truyện (Format) | 4-panel (Kishōtenketsu), Carousel Instagram (`4:5`), hay Webtoon cuộn dọc (`9:16`) | **4-Panel (4 khung vuông/dọc)** cho truyện ngắn, hoặc **Webtoon 6-8 khung** cho truyện có cốt truyện |
 | Phong cách vẽ (Art Style) | Anime/Webtoon màu, Manga nét mực, Chibi dễ thương, hay Western Comic | **Modern Webtoon / Slice-of-life màu tươi sáng** (nét sạch, biểu cảm rõ) |
-| Số lượng nhân vật chính | 1–3 nhân vật (càng ít càng dễ giữ đồng nhất bằng AI) | **2 nhân vật** (1 chính + 1 phụ đối thoại) |
-| Độ dài thoại mỗi khung | Ngắn gọn cho điện thoại hay nhiều lời dẫn | **Tối đa 1–2 bong bóng/khung**, mỗi bong bóng `≤ 12 từ` |
+| Số lượng nhân vật chính | 1-3 nhân vật (càng ít càng dễ giữ đồng nhất bằng AI) | **2 nhân vật** (1 chính + 1 phụ đối thoại) |
+| Độ dài thoại mỗi khung | Ngắn gọn cho điện thoại hay nhiều lời dẫn | **Tối đa 1-2 bong bóng/khung**, mỗi bong bóng `≤ 12 từ` |
 | Ngôn ngữ SFX (Hiệu ứng âm thanh) | Tiếng Việt thuần (*BỤP, XOẢNG, RẦM*) hay tiếng Anh/Nhật | **Tiếng Việt tự nhiên** (kèm gợi ý vị trí đặt chữ) |
 
 ## Quy trình thực hiện chuẩn (Step-by-Step Workflow)
@@ -45,7 +45,7 @@ Thực hiện tuần tự 5 bước để đảm bảo câu chuyện có nhịp 
    - Nếu công cụ vẽ hỗ trợ ảnh tham chiếu (Character Reference / Seed lock), hướng dẫn người dùng tạo 1 tấm *Character Turnaround Sheet* (chính diện + góc nghiêng) trước khi vẽ các khung truyện.
 2. **Chia Nhịp Kể Chuyện (Story Pacing):**
    - Với **4-panel (Kishōtenketsu):** Khung 1 *Khai (Giới thiệu bối cảnh)* → Khung 2 *Thừa (Phát triển tình huống)* → Khung 3 *Chuyển (Cao trào/Bất ngờ)* → Khung 4 *Hợp (Kết đọng/Gây cười)*.
-   - Với **Webtoon cuộn dọc:** Xen kẽ khung rộng toàn cảnh (establishing shot) với khung cận mặt (close-up) và chừa khoảng trắng chuyển cảnh (vertical gutters `150–300 px`) để tạo nhịp thở cảm xúc.
+   - Với **Webtoon cuộn dọc:** Xen kẽ khung rộng toàn cảnh (establishing shot) với khung cận mặt (close-up) và chừa khoảng trắng chuyển cảnh (vertical gutters `150-300 px`) để tạo nhịp thở cảm xúc.
 3. **Phân Khung Chi Tiết (Panel-by-Panel Script):**
    - Lập bảng đầy đủ 5 cột cho từng khung:
      `Panel # | Shot/Angle (Góc máy) | Visual Prompt (Tiếng Anh) | Dialogue Bubble (Thoại tiếng Việt) | SFX (Âm thanh)`.
@@ -72,7 +72,7 @@ Thực hiện tuần tự 5 bước để đảm bảo câu chuyện có nhịp 
 ### Nguyên tắc không làm (Guardrails)
 
 - Không thay đổi tên gọi, màu tóc, kính mắt hoặc trang phục của nhân vật giữa các khung nếu cốt truyện không có cảnh thay đồ.
-- Không đặt hai nhân vật đổi vị trí trái–phải đột ngột qua hai khung liên tiếp (vi phạm quy tắc trục 180 độ) khiến người đọc bị mất phương hướng.
+- Không đặt hai nhân vật đổi vị trí trái-phải đột ngột qua hai khung liên tiếp (vi phạm quy tắc trục 180 độ) khiến người đọc bị mất phương hướng.
 - Không nhồi quá 25 từ vào một khung truyện tranh ngắn; nếu lời thoại dài, hãy tách thành 2 khung hoặc chuyển bớt thông tin sang biểu cảm hình ảnh.
 - Không để AI tự sinh chữ trong khung tranh vì chữ tiếng Việt rất dễ bị lỗi dấu và sai chính tả.
 

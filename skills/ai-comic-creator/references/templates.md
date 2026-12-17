@@ -1,4 +1,4 @@
-# Templates & Worked Example — AI Comic Creator
+# Templates & Worked Example - AI Comic Creator
 
 Tài liệu cung cấp 2 mẫu chuẩn (copy-ready) cho người viết truyện và 1 ví dụ thực tế tiếng Việt hoàn chỉnh.
 
@@ -10,9 +10,9 @@ Tài liệu cung cấp 2 mẫu chuẩn (copy-ready) cho người viết truyện
 ### CHARACTER SHEET & STYLE ANCHOR
 - **Style Anchor (Dán vào cuối mọi prompt):**
   `modern Korean webtoon illustration style, clean crisp lineart, soft cel-shading, vibrant pastel color palette, expressive anime-inspired faces, no text, no speech bubbles, no watermark`
-- **Nhân vật A — [Tên]:**
+- **Nhân vật A - [Tên]:**
   - *Consistency Token (Tiếng Anh):* `[e.g., Minh, 24yo Vietnamese male, messy black hair, round thin glasses, wearing an oversized sage-green hoodie and dark jeans]`
-- **Nhân vật B — [Tên]:**
+- **Nhân vật B - [Tên]:**
   - *Consistency Token (Tiếng Anh):* `[e.g., Linh, 23yo Vietnamese female, shoulder-length brown bob hair with bangs, wearing a cream cardigan over a white t-shirt]`
 - **Quy tắc ghép:** Luôn giữ nguyên cụm Consistency Token ở đầu prompt và Style Anchor ở cuối prompt để tránh đổi trang phục hoặc kiểu tóc.
 ```
@@ -55,6 +55,6 @@ Tài liệu cung cấp 2 mẫu chuẩn (copy-ready) cho người viết truyện
 ### 3. Ghi chú dựng trang & Lettering
 - **Thứ tự đọc Khung 4:** Đặt bong bóng của Huy ở **trên-trái**, bong bóng của Nam ở **dưới-phải** để người đọc bắt đúng nhịp tung hứng hài hước.
 - **Kiểu bong bóng:** Khung 1 dùng viền tròn nét đậm; Khung 2 dùng bong bóng suy nghĩ (viền mây); Khung 3 dùng chữ nhỏ không viền sát miệng; Khung 4 dùng viền tròn thường, chữ *"10 giờ... sáng."* in đậm.
-- **Font chữ gợi ý:** `Nunito ExtraBold` hoặc `Anime Ace Việt hóa`, cỡ chữ đồng đều `14–16 pt` trên canvas `2048 × 2048 px`.
+- **Font chữ gợi ý:** `Nunito ExtraBold` hoặc `Anime Ace Việt hóa`, cỡ chữ đồng đều `14-16 pt` trên canvas `2048 × 2048 px`.
 - **Xuất file:** Lưu 1 bản PNG không nén để lưu trữ và 1 bản JPG (`1080 × 1080 px`, quality `92%`) để đăng Facebook/Instagram sắc nét.
 - **Kiểm tra đồng nhất:** Xác nhận cả 4 khung đều giữ đúng kính gọng tròn đen và áo thun xanh navy của Nam trước khi ghép trang.
