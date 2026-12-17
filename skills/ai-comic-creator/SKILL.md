@@ -13,6 +13,8 @@ metadata:
 
 # AI Comic Creator - Chuyển ý tưởng thành truyện tranh
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Skill hỗ trợ người viết truyện, tác giả nghiệp dư và nhà sáng tạo nội dung biến một ý tưởng sơ khai (1 câu hoặc 1 đoạn văn ngắn) thành **kịch bản phân khung (storyboard)** và **bộ prompt đồng nhất nhân vật** sẵn sàng dựng thành truyện tranh 4 khung (4-koma), truyện ngắn mạng xã hội hoặc Webtoon cuộn dọc.
 
 ## Khi nào kích hoạt (When to Use)

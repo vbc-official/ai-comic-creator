@@ -1,6 +1,6 @@
 {
   "name": "ai-comic-creator",
-  "displayName": "AI Comic Creator - Chuyển ý tưởng thành truyện tranh",
+  "displayName": "AI Comic Creator - Turn story ideas into multi-panel comics | Chuyển ý tưởng thành truyện tranh",
   "version": "1.0.0",
   "author": {
     "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-comic-creator",
   "homepage": "https://github.com/vbc-official/ai-comic-creator",
-  "description": "Chuyển ý tưởng thành truyện tranh. Dành cho Người viết truyện.",
+  "description": "Turn story ideas into multi-panel comics. Chuyển ý tưởng thành truyện tranh. Target: Storytellers / Người viết truyện.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Có một ý tưởng câu chuyện, mẩu hội thoại hài hước hoặc tình huống đời thường và muốn chuyển thành truyện tranh nhiều khung hình",
