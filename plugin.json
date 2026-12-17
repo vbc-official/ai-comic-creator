@@ -1,0 +1,18 @@
+{
+  "name": "ai-comic-creator",
+  "displayName": "AI Comic Creator (AI-42) — Chuyển ý tưởng thành truyện tranh",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-comic-creator",
+  "homepage": "https://github.com/vbc-official/ai-comic-creator",
+  "description": "Chuyển ý tưởng thành truyện tranh. Dành cho Người viết truyện.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Có một ý tưởng câu chuyện, mẩu hội thoại hài hước hoặc tình huống đời thường và muốn chuyển thành truyện tranh nhiều khung hình",
+    "Gặp vấn đề nhân vật bị biến đổi ngoại hình qua từng khung hình khi vẽ bằng AI (đổi kiểu tóc, đổi màu áo, lệch nét mặt)",
+    "Chưa biết cách chia nhịp (pacing), chọn góc máy (shot/angle), viết hiệu ứng âm thanh (SFX) hoặc sắp xếp thứ tự bong bóng thoại (reading order) cho dễ đọc trên điện thoại"
+  ]
+}
