@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-comic-creator",
   "homepage": "https://github.com/vbc-official",
-  "description": "Turn story ideas into multi-panel comics. Chuyển ý tưởng thành truyện tranh. Target: Storytellers / Người viết truyện.",
+  "description": "Turn story ideas into multi-panel comics | Chuyển ý tưởng thành truyện tranh",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Có một ý tưởng câu chuyện, mẩu hội thoại hài hước hoặc tình huống đời thường và muốn chuyển thành truyện tranh nhiều khung hình",

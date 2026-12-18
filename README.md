@@ -52,6 +52,14 @@ Copy `skills/ai-comic-creator/` into `~/.gemini/config/skills/`, `~/.claude/skil
 - *"Gặp vấn đề nhân vật bị biến đổi ngoại hình qua từng khung hình khi vẽ bằng AI (đổi kiểu tóc, đổi màu áo, lệch nét mặt)"*
 - *"Chưa biết cách chia nhịp (pacing), chọn góc máy (shot/angle), viết hiệu ứng âm thanh (SFX) hoặc sắp xếp thứ tự bong bóng thoại (reading order) cho dễ đọc trên điện thoại"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Turn story ideas into multi-panel comics
+- **Target Audience:** Storytellers
+- **Operating Manual:** See [skills/ai-comic-creator/SKILL.md](./skills/ai-comic-creator/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-comic-creator to turn story ideas into multi-panel comics."*
+
 ---
 
 ## License / Giấy phép

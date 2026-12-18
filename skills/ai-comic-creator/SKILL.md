@@ -1,7 +1,7 @@
 ---
 name: ai-comic-creator
 description: >-
-  Use when applying AI Comic Creator: Chuyển ý tưởng thành truyện tranh hoàn chỉnh cho người viết truyện: thiết kế Character Sheet giữ đồng nhất nhân vật, chia nhịp 4-panel hoặc Webtoon cuộn dọc, viết kịch bản từng khung (Góc máy, Prompt, Thoại, SFX) và bố cục bong bóng thoại.
+  Use when you need to turn story ideas into multi-panel comics | Kích hoạt khi cần chuyển ý tưởng thành truyện tranh.
 ---
 
 # AI Comic Creator - Chuyển ý tưởng thành truyện tranh
