@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-comic-creator",
-  "homepage": "https://github.com/vbc-official/ai-comic-creator",
+  "homepage": "https://github.com/vbc-official",
   "description": "Turn story ideas into multi-panel comics. Chuyển ý tưởng thành truyện tranh. Target: Storytellers / Người viết truyện.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [

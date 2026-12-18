@@ -1,14 +1,7 @@
 ---
 name: ai-comic-creator
-description: "Chuyển ý tưởng thành truyện tranh hoàn chỉnh cho người viết truyện: thiết kế Character Sheet giữ đồng nhất nhân vật, chia nhịp 4-panel hoặc Webtoon cuộn dọc, viết kịch bản từng khung (Góc máy, Prompt, Thoại, SFX) và bố cục bong bóng thoại."
-metadata:
-  code: "AI-42"
-  title: "AI Comic Creator"
-  group: "Dễ lan truyền"
-  priority: null
-  target_users: "Người viết truyện"
-  menu_categories: ["Design", "Writing"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI Comic Creator: Chuyển ý tưởng thành truyện tranh hoàn chỉnh cho người viết truyện: thiết kế Character Sheet giữ đồng nhất nhân vật, chia nhịp 4-panel hoặc Webtoon cuộn dọc, viết kịch bản từng khung (Góc máy, Prompt, Thoại, SFX) và bố cục bong bóng thoại.
 ---
 
 # AI Comic Creator - Chuyển ý tưởng thành truyện tranh
